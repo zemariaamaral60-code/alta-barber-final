@@ -507,12 +507,12 @@ export default function Home() {
       <ServicesSection onBook={() => setModalOpen(true)} />
       <Footer onBook={() => setModalOpen(true)} />
 
-  <BookingModal
-  open={modalOpen}
-  onClose={() => setModalOpen(false)}
-  barbers={BARBERS}
-  services={SERVICES} // Esta palavra 'SERVICES' tem de ser igual à constante lá de cima
-/>
+      <BookingModal 
+        open={modalOpen} // TEM de ser 'open', não 'isOpen'
+        onClose={() => setModalOpen(false)}
+        barbers={BARBERS}
+        services={SERVICES} 
+      />
     </main>
   );
 }
